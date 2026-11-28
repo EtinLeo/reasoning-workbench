@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>提问工作台</title>
+ <link rel="stylesheet" href="/style.css">
+ <script type="module" src="/client.js"></script>
+</head>
+<body>
+ <main>
+  <header><p class="eyebrow">模型协作实验</p><h1>提问工作台</h1>
+  <p>一个问题，多条思路。选择直接回答、独立审校或更完整的交叉评估。</p></header>
+  <aside id="demo" hidden>演示模式 · 不调用模型，不对外发送任何输入。</aside>
+  <section id="conversation" aria-label="当前对话" aria-live="polite"></section>
+  <form id="form">
+   <label for="message">输入问题</label>
+   <textarea id="message" rows="4" maxlength="20000" placeholder="写下你想讨论的问题…" required></textarea>
+   <div class="actions">
+    <label for="mode">回答模式</label>
+    <select id="mode">
+     <option value="single">Flash · 直接回答</option>
+     <option value="collaboration">Thinking · 独立回答与审校</option>
+     <option value="pro">Pro · 多路线交叉评估</option>
+     <option value="math">Solve · 推导及反例检查</option>
+    </select>
+    <button id="send" type="submit">发送</button>
+    <button id="stop" type="button" disabled>停止</button>
+    <button id="clear" type="button">清空本页</button>
+   </div>
+  </form>
+  <p id="status" role="status"></p>
+  <footer>对话仅在当前页面内存中保留。正式模式会把相关对话发送给你配置的模型服务。</footer>
+ </main>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="490" viewBox="0 0 880 490" role="img" aria-labelledby="title desc">
+  <title id="title">历史小样本评测：Flash 52、Thinking 83、Pro 79</title>
+  <desc id="desc">四道合成社会科学题，每种模式每题运行一次，全部十二份答卷匿名评分。四题总分满分为一百。Thinking 较 Flash 高三十一分，Pro 较 Flash 高二十七分。对比的是当时的整套模式，不是底层模型本身。</desc>
+  <rect width="880" height="490" rx="20" fill="#f8fafc"/>
+  <g font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+    <text x="45" y="61" font-size="31" font-weight="700" fill="#0f172a">三种工作流，四道难题</text>
+    <text x="46" y="97" font-size="17" fill="#475569">同一组 4 道题 · 各模式每题运行 1 次 · 盲评总分（满分 100）</text>
+    <g stroke="#dae2eb" stroke-width="1">
+      <path d="M166 130V370 M303 130V370 M440 130V370 M577 130V370 M714 130V370"/>
+    </g>
+    <g font-size="17" font-weight="650" fill="#0f172a">
+      <text x="45" y="184">Flash</text>
+      <text x="45" y="265">Thinking</text>
+      <text x="45" y="346">Pro</text>
+    </g>
+    <rect x="166" y="157" width="284.96" height="43" rx="6" fill="#64748b"/>
+    <rect x="166" y="238" width="454.84" height="43" rx="6" fill="#0f766e"/>
+    <rect x="166" y="319" width="432.92" height="43" rx="6" fill="#335c9e"/>
+    <g fill="#fff" font-size="20" font-weight="700" text-anchor="end">
+      <text x="436" y="185">52</text>
+      <text x="606" y="266">83</text>
+      <text x="584" y="347">79</text>
+    </g>
+    <g font-size="17" font-weight="650" fill="#334155">
+      <text x="735" y="184">对照组</text>
+      <text x="735" y="265">+31 分</text>
+      <text x="735" y="346">+27 分</text>
+    </g>
+    <g text-anchor="middle" fill="#475569" font-size="15">
+      <text x="166" y="399">0</text><text x="303" y="399">25</text><text x="440" y="399">50</text>
+      <text x="577" y="399">75</text><text x="714" y="399">100</text>
+    </g>
+    <path d="M45 421H835" stroke="#dae2eb"/>
+    <text x="45" y="451" font-size="16" fill="#475569">这组结果比较的是整套工作流，而不是底层模型本身。</text>
+  </g>
+</svg>
